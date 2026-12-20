@@ -1,0 +1,20 @@
+# SCNC-1.0 (LicenseRef-SCNC-1.0) — Anthropic Crawler & Fetcher Opt-Out
+# Statutory TDM Reservation pursuant to Directive (EU) 2019/790 Art. 4(3)
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-Agent
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /

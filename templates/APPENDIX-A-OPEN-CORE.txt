@@ -1,0 +1,39 @@
+================================================================================
+APPENDIX A — PROJECT-SPECIFIC OPEN-CORE & TRADEMARK RESERVATIONS
+================================================================================
+
+This Appendix A is attached by the original Licensor named below pursuant to
+Sections 5, 6, and 7 of the Strong Copyleft + No Claude License (SCNC-1.0) and
+forms an integral, non-severable part of the License for this Work.
+
+A.1 Original Licensor Identity & Release Signing Key.
+    - Licensor: <copyright holders>
+    - Official Repository: <https://github.com/org/project>
+    - Official Release Signing Key Fingerprint (PGP / SSH): <key-fingerprint>
+
+A.2 Personal Open-Core Runtime / Linking Exception (Section 5).
+    Solely as a personal exception reserved to the named original Licensor in
+    Section A.1 (and NOT transferable to or exercisable by third-party
+    Licensees or downstream forks), Licensor may combine, link, bundle, or
+    distribute the Work with Licensor's own proprietary components, commercial
+    plugins, cloud control plane, or closed-source runtime modules
+    ("<Proprietary Component Names>") without triggering Section 4.2 source
+    disclosure for those separate proprietary components.
+
+    Nothing in this Section A.2 relaxes Section 2 (Exclusion of Anthropic &
+    Prohibition on Claude Processing) or grants any third party the right to
+    distribute closed-source Derivative Works of the Work.
+
+A.3 Reserved Trademarks, Namespaces & Signing Identities (Section 6).
+    The following identifiers are expressly reserved to the original Licensor
+    and may not be used in unofficial derivatives or forks:
+    - Project Name & Wordmarks: <Project Name>, <Logo / Wordmark>
+    - Package / Bundle Identifiers: <com.example.project>, <@org/package>
+    - Official Domains & Endpoints: <example.com>, <api.example.com>
+    - Official Release Signing Certificates / Keys: <signing-identity>
+
+A.4 Separate Third-Party Assets (Section 7).
+    The following bundled or vendored third-party components remain governed
+    strictly by their respective upstream licenses and are NOT relicensed under
+    SCNC-1.0:
+    - <dependency-name> (<upstream-SPDX-identifier>) — <path-or-url>
